@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RE-HAIR · Activa el cambio</title>
+  <meta name="description" content="RE-HAIR: shampoo en tabletas concentradas con cafeína que se convierten en shampoo líquido al agregar agua.">
+  <link rel="icon" type="image/png" href="./assets/logo-rehair.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <!-- Barra de anuncio -->
+  <div class="announcement">
+    <p>Pequeñas tabletas, grandes cambios.</p>
+  </div>
+
+  <!-- Encabezado / Navegación -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="RE-HAIR, inicio">
+        <img src="./assets/rehair-wordmark.png" alt="RE-HAIR · activa el cambio">
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#producto">Producto</a></li>
+          <li><a href="#filosofia">Filosofía</a></li>
+          <li><a href="#como-usar">Cómo se usa</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#comprar" class="header__cart">Comprar</a>
+        <button class="nav-toggle" aria-label="Abrir menú" onclick="document.getElementById('nav').classList.toggle('is-open')">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. Pantalla principal -->
+    <section class="hero" id="inicio">
+      <img class="hero__deco hero__deco--leaves" src="./assets/hojas-rama.png" alt="" aria-hidden="true">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Innovación que transforma. Cuidado que inspira.</p>
+          <h1 class="hero__title">Reinventamos el shampoo. <em>Transformamos tu rutina.</em></h1>
+          <p class="hero__text">Descubre RE-HAIR, una nueva experiencia de cuidado capilar con cafeína, en un formato concentrado que cobra vida al agregar agua.</p>
+          <div class="hero__buttons">
+            <a href="#comprar" class="btn btn--primary">Quiero mi RE-HAIR</a>
+            <a href="#producto" class="btn btn--outline">Conoce el producto</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <img class="hero__product" src="./assets/tabletas.png" alt="Tres tabletas de shampoo RE-HAIR con hojas verdes">
+          <img class="hero__deco hero__deco--flower" src="./assets/flor-cafe.png" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Frases comerciales (cinta) -->
+    <section class="ticker" aria-label="Frases RE-HAIR">
+      <div class="ticker__track">
+        <span>Reinventa tu rutina, transforma tu impacto.</span>
+        <img src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+        <span>Tu cabello merece un cambio.</span>
+        <img src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+        <span>La innovación también puede ser natural.</span>
+        <img src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+        <span>Una nueva generación de cuidado capilar.</span>
+        <img src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+        <span>Todo lo que necesitas, en una tableta.</span>
+        <img src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+        <!-- duplicado para el desplazamiento continuo -->
+        <span aria-hidden="true">Reinventa tu rutina, transforma tu impacto.</span>
+        <img src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+        <span aria-hidden="true">Tu cabello merece un cambio.</span>
+        <img src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+        <span aria-hidden="true">La innovación también puede ser natural.</span>
+        <img src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+        <span aria-hidden="true">Una nueva generación de cuidado capilar.</span>
+        <img src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+        <span aria-hidden="true">Todo lo que necesitas, en una tableta.</span>
+        <img src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+      </div>
+    </section>
+
+    <!-- 3. Conoce nuestro producto -->
+    <section class="section product" id="producto">
+      <div class="container product__inner">
+        <div class="product__visual">
+          <img src="./assets/logo-rehair.png" alt="Logotipo RE-HAIR con flores de café">
+        </div>
+        <div class="product__content">
+          <p class="eyebrow">Conoce nuestro producto</p>
+          <h2 class="section__title">Tu shampoo de siempre, <em>reinventado.</em></h2>
+          <p>RE-HAIR transforma el concepto tradicional del shampoo mediante una fórmula concentrada en tabletas con cafeína, diseñada para reconstituirse en agua y convertirse en shampoo líquido.</p>
+          <p>Cada empaque contiene tres tabletas que rinden hasta 600 mL de shampoo, permitiéndote reutilizar tu envase favorito y disfrutar de una rutina de cuidado capilar más consciente.</p>
+
+          <div class="stats">
+            <div class="stat">
+              <svg class="stat__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 20.5 3.5 13.5a4.95 4.95 0 1 1 7-7l7 7a4.95 4.95 0 1 1-7 7Z"/><path d="m8.5 8.5 7 7"/></svg>
+              <span class="stat__number">3</span>
+              <span class="stat__label">Tabletas por caja</span>
+            </div>
+            <div class="stat">
+              <svg class="stat__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg>
+              <span class="stat__number">600 mL</span>
+              <span class="stat__label">Rendimiento total</span>
+            </div>
+            <div class="stat">
+              <svg class="stat__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+              <span class="stat__number">1</span>
+              <span class="stat__label">Envase reutilizable</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Nuestra filosofía -->
+    <section class="section philosophy" id="filosofia">
+      <img class="philosophy__deco" src="./assets/esquina-lineas.png" alt="" aria-hidden="true">
+      <div class="container">
+        <div class="section__header">
+          <p class="eyebrow eyebrow--light">Nuestra filosofía</p>
+          <h2 class="section__title">Cuatro pilares, <em>un mismo cambio.</em></h2>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <img src="./assets/pilar-1.png" alt="Ícono de gota de agua con hojas">
+            <h3><span>RE</span>constituye</h3>
+            <p>Agrega agua y transforma una pequeña tableta en tu shampoo líquido.</p>
+          </article>
+          <article class="pillar">
+            <img src="./assets/pilar-2.png" alt="Ícono de reciclaje con brote">
+            <h3><span>RE</span>utiliza</h3>
+            <p>Dale una nueva vida a tu envase. No necesitas comprar una botella nueva cada vez.</p>
+          </article>
+          <article class="pillar">
+            <img src="./assets/pilar-3.png" alt="Ícono de hoja">
+            <h3><span>RE</span>duce</h3>
+            <p>Elige un formato concentrado que busca reducir el consumo de envases plásticos y el transporte de agua.</p>
+          </article>
+          <article class="pillar">
+            <img src="./assets/pilar-4.png" alt="Ícono de bombillo con brote">
+            <h3><span>RE</span>inventa</h3>
+            <p>Descubre una manera diferente de cuidar tu cabello sin renunciar a la comodidad del shampoo líquido.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo se usa -->
+    <section class="section steps" id="como-usar">
+      <div class="container">
+        <div class="section__header">
+          <p class="eyebrow">Guía de uso</p>
+          <h2 class="section__title">El agua la pones tú. <em>La innovación, nosotros.</em></h2>
+        </div>
+        <ol class="steps__list">
+          <li class="step">
+            <div class="step__img"><img src="./assets/paso-1.png" alt="Tableta cayendo dentro de un envase vacío"></div>
+            <span class="step__number">1</span>
+            <h3>Coloca la tableta</h3>
+            <p>Deposita una tableta RE-HAIR dentro de tu envase limpio.</p>
+          </li>
+          <li class="step">
+            <div class="step__img"><img src="./assets/paso-2.png" alt="Agua tibia vertiéndose en el envase"></div>
+            <span class="step__number">2</span>
+            <h3>Agrega agua</h3>
+            <p>Vierte 200 mL de agua tibia sobre la tableta.</p>
+          </li>
+          <li class="step">
+            <div class="step__img"><img src="./assets/paso-3.png" alt="Envase siendo agitado"></div>
+            <span class="step__number">3</span>
+            <h3>Agita</h3>
+            <p>Agita el envase hasta que la tableta se disuelva por completo.</p>
+          </li>
+          <li class="step">
+            <div class="step__img"><img src="./assets/paso-4.png" alt="Persona lavándose el cabello con espuma"></div>
+            <span class="step__number">4</span>
+            <h3>Disfruta</h3>
+            <p>Úsalo como tu shampoo líquido de siempre.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Banner de frase -->
+    <section class="quote-banner">
+      <div class="container quote-banner__inner">
+        <img src="./assets/divisor-flor.png" alt="" aria-hidden="true">
+        <p>Menos envases, más posibilidades.</p>
+      </div>
+    </section>
+
+    <!-- 5. Ingrediente protagonista: la cafeína -->
+    <section class="section caffeine">
+      <div class="container caffeine__inner">
+        <div class="caffeine__content">
+          <p class="eyebrow">Nuestro ingrediente protagonista: la cafeína</p>
+          <h2 class="section__title">Inspirado en la naturaleza. <em>Desarrollado con ciencia.</em></h2>
+          <p>Incorporamos cafeína como ingrediente protagonista de nuestra fórmula, combinando la innovación cosmética con el cuidado capilar.</p>
+          <p>Una propuesta inspirada en uno de los ingredientes más emblemáticos de Costa Rica: el café.</p>
+        </div>
+        <div class="caffeine__visual">
+          <img class="caffeine__leaves" src="./assets/ramita.png" alt="" aria-hidden="true">
+          <img class="caffeine__flower" src="./assets/flor-cafe.png" alt="Flor de café con hoja">
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Compromiso ambiental -->
+    <section class="section planet">
+      <div class="container planet__inner">
+        <div class="planet__visual">
+          <img src="./assets/icono-tableta.png" alt="Ilustración de una tableta con hojas">
+        </div>
+        <div class="planet__content">
+          <p class="eyebrow eyebrow--light">Compromiso ambiental</p>
+          <h2 class="section__title">¿Por qué transportar agua cuando puedes <em>agregarla en casa?</em></h2>
+          <p>En RE-HAIR creemos que los pequeños cambios pueden marcar la diferencia.</p>
+          <p>Por eso, desarrollamos un formato concentrado que busca reducir la necesidad de nuevos envases plásticos y evitar el transporte innecesario de agua.</p>
+          <p class="planet__highlight">Porque cuidar de ti también puede ser una oportunidad para cuidar del planeta.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Sobre nosotros -->
+    <section class="section about" id="nosotros">
+      <div class="container about__inner">
+        <p class="eyebrow">Sobre nosotros</p>
+        <h2 class="section__title">La ciencia detrás <em>del cambio.</em></h2>
+        <img class="about__wave" src="./assets/onda-doble.png" alt="" aria-hidden="true">
+        <p>RE-HAIR nace en Costa Rica como una iniciativa de estudiantes de Química de la Universidad de Costa Rica, con el propósito de reinventar los productos de cuidado personal mediante la ciencia, la innovación y la responsabilidad ambiental.</p>
+        <p>Creemos que la química tiene el poder de transformar nuestra vida cotidiana y crear nuevas alternativas de consumo.</p>
+        <p class="about__highlight">Más que un shampoo, RE-HAIR representa una invitación al cambio.</p>
+
+        <div class="partners">
+          <p class="partners__label">Con el apoyo de</p>
+          <div class="partners__logos">
+            <img src="./assets/logo-planta-piloto-ucr.png" alt="Planta Piloto UCR">
+            <img src="./assets/logo-fedi.png" alt="FEDI">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Preguntas frecuentes -->
+    <section class="section faq" id="preguntas">
+      <div class="container faq__inner">
+        <div class="section__header">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 class="section__title">Todo lo que quieres <em>saber.</em></h2>
+        </div>
+        <div class="faq__list">
+          <details class="faq__item" open>
+            <summary>¿RE-HAIR es un shampoo sólido?</summary>
+            <p>RE-HAIR se presenta en tabletas sólidas concentradas, pero está diseñado para convertirse en shampoo líquido antes de su aplicación.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Cuánto shampoo puedo preparar con una caja?</summary>
+            <p>Cada caja contiene tres tabletas. Cada tableta permite preparar 200 mL de shampoo, para un rendimiento total de 600 mL.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Necesito comprar un envase especial?</summary>
+            <p>No. Puedes reutilizar un envase limpio y adecuado para almacenar tu shampoo.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Por qué contiene cafeína?</summary>
+            <p>La cafeína es un ingrediente de interés en las formulaciones cosméticas destinadas al cuidado capilar y constituye el ingrediente protagonista de RE-HAIR.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Qué lo diferencia de un shampoo en barra?</summary>
+            <p>A diferencia de los shampoos en barra de aplicación directa, RE-HAIR se reconstituye en agua para ofrecer la experiencia de un shampoo líquido convencional.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Sección final de compra -->
+    <section class="cta" id="comprar">
+      <div class="container">
+        <div class="cta__card">
+          <img class="cta__deco cta__deco--left" src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+          <img class="cta__deco cta__deco--right" src="./assets/flor-lineal.png" alt="" aria-hidden="true">
+          <img class="cta__logo" src="./assets/rehair-wordmark-crema.png" alt="RE-HAIR · activa el cambio">
+          <h2 class="cta__title">Es momento de <em>activar el cambio.</em></h2>
+          <p>Reinventa tu rutina de cuidado capilar, una tableta a la vez.</p>
+          <a href="#" class="btn btn--light">Quiero mi RE-HAIR</a>
+          <p class="cta__pillars"><span>RE</span>constituye · <span>RE</span>utiliza · <span>RE</span>duce · <span>RE</span>inventa</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container newsletter__inner">
+        <img class="newsletter__deco" src="./assets/flor-cafe.png" alt="" aria-hidden="true">
+        <h2 class="section__title">Sé parte <em>del cambio.</em></h2>
+        <p>Únete a nuestra comunidad y descubre novedades, consejos de cuidado capilar, lanzamientos y promociones exclusivas.</p>
+        <form class="newsletter__form" onsubmit="return false;">
+          <input type="email" placeholder="Tu correo electrónico" aria-label="Correo electrónico" required>
+          <button type="submit" class="btn btn--accent">Suscribirme</button>
+        </form>
+        <p class="newsletter__note">Una nueva forma de cuidarte está comenzando.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="./assets/rehair-wordmark-crema.png" alt="RE-HAIR · activa el cambio">
+        <p>El futuro del cuidado capilar comienza aquí.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Explora</h4>
+        <ul>
+          <li><a href="#producto">Producto</a></li>
+          <li><a href="#filosofia">Filosofía</a></li>
+          <li><a href="#como-usar">Cómo se usa</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>RE-HAIR</h4>
+        <ul>
+          <li><a href="#nosotros">Sobre nosotros</a></li>
+          <li><a href="#preguntas">Preguntas frecuentes</a></li>
+          <li><a href="#comprar">Comprar</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Síguenos</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 RE-HAIR · Hecho en Costa Rica</p>
+      <p>Transforma tu rutina, no tu planeta.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
