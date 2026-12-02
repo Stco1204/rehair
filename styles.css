@@ -715,3 +715,50 @@ h1 em, h2 em { font-style: italic; font-weight: 500; }
 @media (max-width: 560px) {
   .soon__deco { display: none; }
 }
+
+/* =========================================
+   Formulario de correo: carga y confirmación
+   ========================================= */
+.btn.is-loading { display: inline-flex; align-items: center; justify-content: center; gap: 10px; cursor: progress; }
+.btn:disabled:hover { transform: none; }
+.newsletter__form input:disabled { opacity: 0.6; }
+.spinner {
+  width: 16px; height: 16px;
+  border: 2px solid rgba(250, 248, 242, 0.35);
+  border-top-color: var(--crema);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.newsletter__form.is-done {
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border-color: var(--salvia);
+  animation: fadeIn 0.4s ease;
+}
+.form-done__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px; height: 30px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--verde-musgo);
+}
+.form-done__icon svg {
+  width: 18px; height: 18px;
+  fill: none;
+  stroke: var(--crema);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.form-done__text { font-weight: 500; color: var(--verde-oscuro); font-size: 0.95rem; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 560px) {
+  .newsletter__form.is-done { flex-direction: row; border-radius: 999px; }
+}
