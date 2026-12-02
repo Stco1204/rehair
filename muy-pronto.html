@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muy pronto · RE-HAIR</title>
+  <meta name="description" content="RE-HAIR estará disponible muy pronto. Déjanos tu correo y sé de las primeras personas en activar el cambio.">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <div class="announcement">
+    <p>Pequeñas tabletas, grandes cambios.</p>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="./index.html" class="logo" aria-label="RE-HAIR, inicio">
+        <img src="./assets/rehair-wordmark.webp" alt="RE-HAIR · activa el cambio" width="900" height="278">
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="./index.html#producto">Producto</a></li>
+          <li><a href="./index.html#filosofia">Filosofía</a></li>
+          <li><a href="./index.html#como-usar">Cómo se usa</a></li>
+          <li><a href="./index.html#nosotros">Nosotros</a></li>
+          <li><a href="./index.html#preguntas">Preguntas</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="./index.html" class="header__cart">Volver</a>
+        <button class="nav-toggle" aria-label="Abrir menú" onclick="document.getElementById('nav').classList.toggle('is-open')">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="soon">
+      <img class="soon__deco soon__deco--top" src="./assets/hojas-rama.webp" alt="" aria-hidden="true" width="252" height="282">
+      <img class="soon__deco soon__deco--bottom" src="./assets/ramita.webp" alt="" aria-hidden="true" width="246" height="229">
+
+      <div class="container soon__inner">
+        <div class="soon__content">
+          <p class="eyebrow">Tienda en línea</p>
+          <h1 class="soon__title">Muy <em>pronto.</em></h1>
+          <p class="soon__text">Estamos preparando todo para que puedas tener RE-HAIR en tus manos. Déjanos tu correo y te avisaremos en cuanto esté disponible.</p>
+
+          <form class="newsletter__form soon__form" id="soon-form">
+            <input type="email" placeholder="Tu correo electrónico" aria-label="Correo electrónico" required>
+            <button type="submit" class="btn btn--accent">Avísame</button>
+          </form>
+          <p class="form-msg" id="soon-msg" role="status" aria-live="polite"></p>
+
+          <p class="soon__note">Es momento de activar el cambio.</p>
+          <a href="./index.html" class="soon__back">← Volver al inicio</a>
+        </div>
+
+        <div class="soon__visual">
+          <img src="./assets/product.webp" alt="Caja de RE-HAIR Shampoo concentrado en tabletas con cafeína, junto a tres tabletas" width="817" height="900" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer footer--small">
+    <div class="container footer__bottom">
+      <p>© 2026 RE-HAIR · Hecho en Costa Rica</p>
+      <p>Transforma tu rutina, no tu planeta.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mensaje de confirmación. Para guardar los correos, conecta este formulario
+    // a un servicio como Formspree o Google Forms.
+    document.getElementById('soon-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('soon-msg').textContent = '¡Gracias! Te avisaremos cuando RE-HAIR esté disponible.';
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
